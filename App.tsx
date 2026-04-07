@@ -2,6 +2,7 @@
 import React from 'react';
 import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { LoginPage } from './pages/LoginPage';
 import { ASOCDashboard } from './pages/ASOCDashboard';
 import { RiskAnalyticsDashboard } from './pages/RiskAnalyticsDashboard';
 import { DataIngestionDashboard } from './pages/DataIngestionDashboard';
@@ -15,8 +16,9 @@ const App: React.FC = () => {
   return (
     <HashRouter>
       <Routes>
+        <Route path="/" element={<Navigate to="/login" replace />} />
+        <Route path="/login" element={<LoginPage />} />
         <Route element={<Layout />}>
-          <Route path="/" element={<Navigate to="/command-control/asoc" replace />} />
           <Route path="/command-control/asoc" element={<ASOCDashboard />} />
           <Route path="/command-control/xai-audit" element={<XAIAuditDashboard />} />
           <Route path="/pre-travel/traveler-module" element={<TravelerModuleDashboard />} />
