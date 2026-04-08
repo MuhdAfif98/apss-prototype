@@ -32,18 +32,16 @@ const UserCircleIcon = () => (
 
 // ── Logos ──────────────────────────────────────────────────────────
 
-const base = import.meta.env.BASE_URL;
-
 const APSSLogo = () => (
-  <img src={`${base}images/apss-logo.png`} alt="APSS" className="h-10 w-auto flex-shrink-0" />
+  <img src="/images/apss-logo.png" alt="APSS" className="h-10 w-auto flex-shrink-0" />
 );
 
 const MaldivesImmigrationLogo = () => (
-  <img src={`${base}images/immigration-logo.png`} alt="Maldives Immigration" className="h-10 w-auto flex-shrink-0" />
+  <img src="/images/immigration-logo.png" alt="Maldives Immigration" className="h-10 w-auto flex-shrink-0" />
 );
 
 const VelanaAirportLogo = () => (
-  <img src={`${base}images/hsj.svg`} alt="Velana International Airport" className="h-10 w-auto flex-shrink-0" />
+  <img src="/images/hsj.svg" alt="Velana International Airport" className="h-10 w-auto flex-shrink-0" />
 );
 
 // ── Quick login roles ──────────────────────────────────────────────
